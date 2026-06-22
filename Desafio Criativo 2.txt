@@ -1,0 +1,3 @@
+Quero que a IA gere um plano de estudos para um estudante de nível intermediário de inglês com o objetivo de aperfeiçoar seu aprendizado e melhorar seu desempenho nos estudos desse idioma.
+Considere o contexto de tempo máximo de estudo de 1 hora por dia, de segunda a sexta. O conteúdo deve ter formato de lista simples, separando cada dia por tópicos.
+Evite dar sugestões de vídeos de canais do Youtube.
